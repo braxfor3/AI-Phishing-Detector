@@ -38,6 +38,35 @@ Unlike applications that rely entirely on AI-generated security decisions, this 
 
 The application demonstrates practical skills in cybersecurity, artificial intelligence, secure software development, threat analysis, cloud deployment, and defensive security engineering.
 
+
+## V2.2 Application Screenshots
+
+### Public Cloud Dashboard
+
+Interactive cloud demonstration with privacy controls, environment status, and built-in fictional email examples.
+
+![V2.2 Cloud Dashboard](screenshots/v22_cloud_dashboard.png)
+
+### High-Risk Threat Analysis
+
+Independent risk scoring, circular risk visualization, detected threat indicators, and supporting evidence.
+
+![V2.2 High Risk Analysis](screenshots/v22_high_risk.png)
+
+### Local AI Analysis History
+
+Successful local demonstration testing with Ollama, controlled AI explanations, and prompt injection protection.
+
+![V2.2 Local Analysis History](screenshots/v22_local_history.png)
+
+### Public Cloud Analysis History
+
+Successful cloud demonstration testing using independent rule-based detection without requiring a paid AI API.
+
+![V2.2 Cloud Analysis History](screenshots/v22_cloud_history.png)
+
+---
+
 ## Application Screenshots
 
 The following screenshots document the application's V2.1 development and security testing. The live demonstration provides the latest V2.2 interface.
