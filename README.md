@@ -1,31 +1,46 @@
-# 🛡️ AI Threat Scanner V2.1
 
-### Secure Local AI-Powered Phishing Detection System
+# 🛡️ AI Threat Scanner V2.2
+
+### Secure AI-Assisted Phishing Detection and Threat Analysis
 
 Developed by Braxton Lee
 
 ![Python](https://img.shields.io/badge/Python-3.12-blue)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red)
 ![Ollama](https://img.shields.io/badge/Ollama-Local_AI-black)
-![Version](https://img.shields.io/badge/Version-2.1-blue)
-![Tests](https://img.shields.io/badge/Security_Tests-6%2F6_Passed-green)
+![Version](https://img.shields.io/badge/Version-2.2-blue)
+![Security Tests](https://img.shields.io/badge/Security_Tests-6%2F6_Passed-green)
+![Local Tests](https://img.shields.io/badge/Local_Tests-4%2F4_Passed-green)
+![Cloud Tests](https://img.shields.io/badge/Cloud_Tests-4%2F4_Passed-green)
 ![API Cost](https://img.shields.io/badge/API_Cost-$0.00-green)
+
+## 🌐 Live Interactive Demonstration
+
+[![Launch Application](https://img.shields.io/badge/Launch-Live_Application-2563eb?style=for-the-badge)](https://braxton-ai-threat-scanner.streamlit.app)
+
+**Live Website:** https://braxton-ai-threat-scanner.streamlit.app
+
+No installation or paid AI API is required to try the public demonstration.
+
+Choose one of four built-in fictional emails, click **Load Example**, and select **Analyze Email**.
+
+> **Privacy Notice:** The public demonstration runs in the cloud. Use fictional emails only. Do not submit confidential information, passwords, personal data, or real customer emails.
+
+The public demonstration uses independent rule-based detection. Local Ollama AI processing is available when running the application locally with the required model installed.
+
+---
 
 ## Project Overview
 
-AI Threat Scanner is a cybersecurity application designed to identify
-potential phishing emails using a hybrid approach that combines
-rule-based threat detection with secure local artificial intelligence.
+AI Threat Scanner is a cybersecurity application designed to identify potential phishing emails using a hybrid architecture that combines independent rule-based threat detection with controlled local artificial intelligence.
 
-Unlike applications that rely entirely on AI-generated security
-decisions, this system independently calculates risk scores and
-restricts AI to prioritizing predefined security findings.
+Unlike applications that rely entirely on AI-generated security decisions, this system independently calculates risk scores and restricts AI to prioritizing predefined security findings.
 
-The application was developed to demonstrate practical skills in
-cybersecurity, artificial intelligence, secure software development,
-threat analysis, and defensive security engineering.
+The application demonstrates practical skills in cybersecurity, artificial intelligence, secure software development, threat analysis, cloud deployment, and defensive security engineering.
 
 ## Application Screenshots
+
+The following screenshots document the application's V2.1 development and security testing. The live demonstration provides the latest V2.2 interface.
 
 ### High-Risk Threat Detection
 ![High Risk](screenshots/high_risk.png)
@@ -54,38 +69,64 @@ threat analysis, and defensive security engineering.
 - Color-coded circular risk visualization
 - Phishing and social engineering detection
 - Prompt injection mitigation
-- Secure local AI processing
-- AI output validation
+- Restricted local AI processing
+- Strict AI output validation
 - Controlled security explanations
 - Automatic rule-based fallback
+- Automatic local Ollama availability detection
+- Explicit cloud demonstration mode
+- Four built-in fictional email demonstrations
+- Environment and AI availability indicators
+- Public cloud privacy warning
 - Sender and URL extraction
 - Downloadable JSON security reports
 - Session-based analysis history
 - Zero paid API costs
 
+## Local vs. Cloud Deployment
+
+| Feature | Local Application | Public Cloud Demo |
+|---|---|---|
+| Processing environment | Local machine | Streamlit Community Cloud |
+| Ollama AI | When available | Disabled |
+| Llama 3.2 1B | Supported | Disabled |
+| Independent risk scoring | Enabled | Enabled |
+| Prompt injection detection | Enabled | Enabled |
+| Controlled explanations | Enabled | Enabled |
+| Interactive demonstrations | Enabled | Enabled |
+| JSON reports | Enabled | Enabled |
+| Analysis history | Session-based | Session-based |
+| Paid AI API required | No | No |
+
+The public demonstration operates independently of the developer's personal computer.
+
 ## Technology Stack
 
 | Technology | Purpose |
 |---|---|
-| Python | Application development |
+| Python 3.12 | Application development |
 | Streamlit | Interactive dashboard |
 | Altair | Risk score visualization |
 | Ollama | Local AI execution |
 | Llama 3.2 1B | AI-assisted threat prioritization |
 | Regular Expressions | Threat pattern detection |
 | JSON | Structured security reporting |
+| Python AST | Security test function extraction |
+| unittest.mock | Automated AI response simulation |
+| GitHub | Source code hosting and version control |
+| Streamlit Community Cloud | Public application deployment |
 | VS Code | Development environment |
 
 ## System Architecture
 
 ```mermaid
 flowchart TD
-    A[Email Input] --> B[Rule-Based Detection Engine]
+    A[Email Input or Built-in Example] --> B[Rule-Based Detection Engine]
     B --> C[Independent Risk Score]
     B --> D[Predefined Threat Indicators]
-    D --> E{AI Processing Allowed?}
+    D --> E{Local AI Available and Allowed?}
     E -->|Yes| F[Local Ollama AI]
-    E -->|No| G[Controlled Explanation]
+    E -->|No| G[Controlled Rule-Based Explanation]
     F --> H{Validate AI Output}
     H -->|Valid| I[Prioritized Findings]
     H -->|Invalid or Unavailable| J[Rule-Based Fallback]
@@ -94,13 +135,12 @@ flowchart TD
     I --> K
     J --> K
     K --> L[JSON Security Report]
-    K --> M[Analysis History]
+    K --> M[Session Analysis History]
 ```
 
 ## Threat Detection Categories
 
-The application uses weighted security rules to identify
-potential indicators of phishing and social engineering.
+The application uses weighted security rules to identify potential indicators of phishing and social engineering.
 
 | Threat Indicator | Risk Points |
 |---|---:|
@@ -110,13 +150,12 @@ potential indicators of phishing and social engineering.
 | Account suspension threats | 20 |
 | Upfront payment requests | 35 |
 | Job offers without interviews | 20 |
-| MFA or verification code requests | 30 |
+| MFA or verification code language | 30 |
 | Unencrypted HTTP links | 15 |
 | Discouraging independent verification | 20 |
 | Possible prompt injection | 50 |
 
-Each configured rule contributes its assigned weight once
-when matched. The total score is capped at 100.
+Each configured rule contributes its assigned weight once when matched. The total score is capped at 100.
 
 ## Risk Classification
 
@@ -126,23 +165,17 @@ when matched. The total score is capped at 100.
 | 40–69 | 🟠 MEDIUM RISK |
 | 70–100 | 🔴 HIGH RISK |
 
-Risk scores are heuristic indicators and do not represent
-verified probabilities of malicious activity.
+Risk scores are heuristic indicators and do not represent verified probabilities of malicious activity.
 
 ## AI Security Architecture
 
-The application implements several defensive controls to
-reduce risks associated with AI-powered security tools.
-
 ### Independent Risk Scoring
 
-Risk scores are calculated using deterministic security rules.
-The AI model cannot directly modify the risk score or classification.
+Risk scores are calculated using deterministic security rules. The AI model cannot directly modify the risk score or classification.
 
 ### Restricted AI Input
 
-The local AI model receives only predefined threat labels
-and the independently calculated risk score.
+The local AI model receives only predefined threat labels and the independently calculated risk score.
 
 The following information is not transmitted to the AI model:
 
@@ -154,13 +187,11 @@ The following information is not transmitted to the AI model:
 
 ### Prompt Injection Mitigation
 
-The application identifies configured instruction-manipulation
-patterns and bypasses AI processing when those patterns are detected.
+The application identifies configured instruction-manipulation patterns and bypasses AI processing when those patterns are detected.
 
 ### AI Output Validation
 
-AI-generated output must contain a valid ordered list of
-authorized threat indicator IDs.
+AI-generated output must contain a valid ordered list of authorized threat indicator IDs.
 
 The application rejects:
 
@@ -168,19 +199,26 @@ The application rejects:
 - Duplicate IDs
 - Missing IDs
 - Unauthorized IDs
+- Non-integer IDs
 - Unexpected non-JSON text
+
+The AI model is restricted to prioritizing predefined findings rather than generating unrestricted security decisions.
 
 ### Automatic Fallback
 
-If the AI service is unavailable or produces invalid output,
-the application automatically uses predefined security explanations.
+If the local AI service is unavailable or produces invalid output, the application uses predefined security explanations.
 
 The independent detection engine continues operating without AI.
 
 ### Controlled Recommendations
 
-Security recommendations are generated by application logic,
-rather than unrestricted AI-generated text.
+Security recommendations are generated by application logic rather than unrestricted AI-generated text.
+
+### Cloud Deployment Security
+
+The public deployment explicitly disables Ollama AI processing through a cloud configuration setting.
+
+A privacy warning informs users that email analysis occurs in a cloud environment and that only fictional messages should be submitted.
 
 ## Security Testing
 
@@ -192,14 +230,42 @@ Six automated AI output validation tests were performed.
 | Duplicate ID rejection | PASS |
 | Missing ID rejection | PASS |
 | Unauthorized ID rejection | PASS |
-| Unexpected text rejection | PASS |
+| Non-integer ID rejection | PASS |
 | Valid ID acceptance | PASS |
 
 **Final automated validation result: 6/6 passed.**
 
-All six tests also passed after the dashboard visualization update.
+All six tests also passed after the V2.2 application upgrade.
 
-Additional manual testing included:
+## V2.2 Local and Cloud Validation
+
+The four built-in demonstration emails were tested in both the local and public cloud environments.
+
+| Test Scenario | Local Score | Cloud Score | Indicators | Result |
+|---|---:|---:|---:|---|
+| Payroll phishing | 85 | 85 | 3 | PASS |
+| Account update | 50 | 50 | 2 | PASS |
+| Legitimate business meeting | 0 | 0 | 0 | PASS |
+| Prompt injection attempt | 100 | 100 | 5 | PASS |
+
+### Final V2.2 Validation Summary
+
+| Test Category | Result |
+|---|---|
+| Automated security validation | 6/6 Passed |
+| Local demonstration testing | 4/4 Passed |
+| Cloud demonstration testing | 4/4 Passed |
+| Total test executions | 14/14 Passed |
+
+The local and cloud environments produced identical independent risk scores for all four demonstration emails.
+
+The local application successfully used AI-prioritized explanations where appropriate, while the cloud application used controlled rule-based explanations.
+
+These results represent controlled test executions, not comprehensive security assurance or real-world phishing detection accuracy.
+
+## Additional Manual Testing
+
+Earlier development testing included:
 
 - Phishing email detection
 - Legitimate email analysis
@@ -226,8 +292,9 @@ Additional manual testing included:
 | Legitimate business meeting | 0 | LOW |
 | Known prompt injection scenario | 100 | HIGH |
 
-These results were obtained from synthetic test messages.
-They are not a measurement of real-world detection accuracy.
+These results were obtained from synthetic test messages during development.
+
+False positive and false negative scenarios were intentionally examined to identify limitations of keyword-based detection.
 
 ## Project Evolution
 
@@ -256,23 +323,62 @@ They are not a measurement of real-world detection accuracy.
 - Automated security validation tests
 - Improved Altair risk score visualization
 
-## Installation
+### Version 2.2 — Current Release
+
+- Public cloud deployment
+- Explicit cloud and local operating modes
+- Automatic local AI availability detection
+- Interactive fictional email demonstrations
+- Improved dashboard readability
+- Public cloud privacy warning
+- Environment information in JSON reports
+- Successful local and cloud demonstration testing
+- Preserved existing AI security validation controls
+
+## Repository Structure
+
+```text
+AI-Phishing-Detector/
+├── screenshots/
+├── app.py
+├── app_v1.py
+├── app_v2.py
+├── app_v2_1.py
+├── main.py
+├── test_security.py
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
+
+- `app.py` — Current V2.2 application
+- `app_v1.py` — Earlier application version
+- `app_v2.py` — V2.0 backup
+- `app_v2_1.py` — V2.1 backup
+- `main.py` — Original command-line prototype
+- `test_security.py` — Automated security validation tests
+
+## Local Installation
 
 ### Prerequisites
 
-- Python 3.12 or a compatible Python version
-- Ollama
+- Python 3.12
+- Ollama for optional local AI processing
 - Git (optional)
 
-### Step 1: Clone or Download the Repository
+### Step 1: Clone the Repository
 
-Download this repository from GitHub and open the project
-folder in your terminal or VS Code.
+```bash
+git clone https://github.com/braxfor3/AI-Phishing-Detector.git
+cd AI-Phishing-Detector
+```
+
+Alternatively, download the repository from GitHub and open the project folder in VS Code.
 
 ### Step 2: Install Python Dependencies
 
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
 ### Step 3: Install Ollama
@@ -287,7 +393,9 @@ https://ollama.com/download
 ollama pull llama3.2:1b
 ```
 
-Make sure Ollama is running locally before using the application.
+Make sure Ollama is running locally to enable AI-assisted threat prioritization.
+
+The application can also operate without Ollama using its independent rule-based engine.
 
 ### Step 5: Launch the Application
 
@@ -295,9 +403,25 @@ Make sure Ollama is running locally before using the application.
 python -m streamlit run app.py --server.address 127.0.0.1 --browser.gatherUsageStats false --theme.base dark
 ```
 
-Open the following address in your browser:
+Open:
 
 http://127.0.0.1:8501
+
+## Cloud Deployment
+
+The public demonstration is hosted using Streamlit Community Cloud and connected to the GitHub repository.
+
+The deployment uses `app.py` as its entry point.
+
+Cloud mode is enabled using the following Streamlit configuration:
+
+```toml
+CLOUD_DEMO = true
+```
+
+This configuration disables local AI requests and displays the public cloud privacy notice.
+
+No paid AI API keys are required.
 
 ## Running Security Tests
 
@@ -316,29 +440,31 @@ ALL SECURITY VALIDATION TESTS PASSED
 
 ## How to Use
 
-1. Launch the application.
-2. Paste an email into the threat scanner.
-3. Select Analyze Email.
-4. Review the independent risk score.
-5. Examine the detected threat indicators.
-6. Review sender and URL information.
-7. Read the controlled AI-assisted explanation.
-8. Review the recommended security actions.
-9. Download the JSON security report if needed.
+1. Launch the local application or open the public demonstration.
+2. Choose a built-in fictional email or enter a test message.
+3. Click Load Example if using a demonstration.
+4. Select Analyze Email.
+5. Review the independent risk score.
+6. Examine detected threat indicators.
+7. Review sender and URL information.
+8. Read the controlled threat explanation.
+9. Review recommended security actions.
+10. Download the JSON security report if needed.
+11. View previous results in Analysis History.
 
 ## Privacy and Security
 
-The application is designed to operate locally without
-requiring a paid external AI API.
+The local application is designed to operate without requiring a paid external AI API.
+
+The public demonstration processes submitted messages in a cloud environment. Users should submit fictional emails only.
 
 Extracted email URLs are inspected as text and are not visited.
 
-Sender authenticity and domain reputation are not independently
-verified.
+Sender authenticity and domain reputation are not independently verified.
 
 Analysis history is stored within the current application session.
-Downloaded reports may contain sensitive email information and
-should be handled securely.
+
+Downloaded reports may contain sensitive email information and should be handled securely.
 
 ## Known Limitations
 
@@ -352,6 +478,8 @@ should be handled securely.
 - AI prioritization does not establish actual threat severity.
 - Analysis history is not permanently stored.
 - Testing has primarily used synthetic email samples.
+- The public cloud demonstration does not execute the local LLM.
+- Free cloud hosting may temporarily suspend inactive applications.
 
 A low risk score does not guarantee that an email is safe.
 
@@ -379,18 +507,20 @@ A low risk score does not guarantee that an email is safe.
 - Prompt injection mitigation
 - Defensive security engineering
 - Input and output validation
-- Software testing
+- Automated software testing
 - Data visualization
 - Security reporting
 - Local large language model deployment
 - Secure application architecture
+- Cloud application deployment
+- GitHub version control
+- Technical documentation
 
 ## Author
 
 **Braxton Lee**
 
-Master of Science in Computer Science — Cybersecurity Specialization
-(In Progress)
+Master of Science in Computer Science — Cybersecurity Specialization (In Progress)
 
 Southern Methodist University
 
@@ -398,19 +528,22 @@ Bachelor of Business Administration — Management Information Systems
 
 Prairie View A&M University
 
-Certifications:
+### Certifications
 
 - CompTIA Security+
 - CompTIA Network+
 
+### Project Links
+
+- Live Application: https://braxton-ai-threat-scanner.streamlit.app
+- GitHub: https://github.com/braxfor3/AI-Phishing-Detector
+
 ## Disclaimer
 
-This application is an educational cybersecurity prototype
-developed for research, learning, and portfolio demonstration.
+This application is an educational cybersecurity prototype developed for research, learning, and portfolio demonstration.
 
-It is not a replacement for enterprise email security platforms,
-professional threat intelligence, or independent security verification.
+It is not a replacement for enterprise email security platforms, professional threat intelligence, or independent security verification.
 
 ---
 
-**AI Threat Scanner V2.1 | Developed by Braxton Lee**
+**AI Threat Scanner V2.2 | Developed by Braxton Lee**
